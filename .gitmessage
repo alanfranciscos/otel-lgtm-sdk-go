@@ -1,0 +1,13 @@
+# <type>[optional scope]: <description>
+#
+# Examples:
+# feat: add OTLP gRPC exporter
+# fix: truncate error array in canonical log
+# test: add unit tests for sanitization logic
+#
+# ------------------------------------------------------------------------------
+# Rules:
+# 1. Use English.
+# 2. Maximum 70 characters.
+# 3. Follow Conventional Commits.
+# ------------------------------------------------------------------------------
