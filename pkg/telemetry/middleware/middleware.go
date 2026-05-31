@@ -61,6 +61,7 @@ func GinMiddleware(serviceName string) gin.HandlerFunc {
 			Timestamp:   start,
 			TraceID:     span.SpanContext().TraceID().String(),
 			SpanID:      span.SpanContext().SpanID().String(),
+			Message:     "[CANONICAL]",
 			HTTPMethod:  c.Request.Method,
 			HTTPPath:    path,
 			HTTPStatus:  c.Writer.Status(),
