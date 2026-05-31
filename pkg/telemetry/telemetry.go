@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/alanfranciscos/lgtm-observability-sdk-go/internal/adapters"
-	"github.com/alanfranciscos/lgtm-observability-sdk-go/internal/core"
-	"github.com/alanfranciscos/lgtm-observability-sdk-go/internal/core/ports"
+	"github.com/alanfranciscos/otel-lgtm-sdk-go/internal/adapters"
+	"github.com/alanfranciscos/otel-lgtm-sdk-go/internal/core"
+	"github.com/alanfranciscos/otel-lgtm-sdk-go/internal/core/ports"
 	"go.opentelemetry.io/otel/log"
 	"go.opentelemetry.io/otel/log/global"
 	"go.opentelemetry.io/otel/trace"

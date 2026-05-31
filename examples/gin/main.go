@@ -10,8 +10,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/alanfranciscos/lgtm-observability-sdk-go/pkg/telemetry"
-	"github.com/alanfranciscos/lgtm-observability-sdk-go/pkg/telemetry/middleware"
+	"github.com/alanfranciscos/otel-lgtm-sdk-go/pkg/telemetry"
+	"github.com/alanfranciscos/otel-lgtm-sdk-go/pkg/telemetry/middleware"
 	"github.com/gin-gonic/gin"
 	otellog "go.opentelemetry.io/otel/log"
 )

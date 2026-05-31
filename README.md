@@ -15,7 +15,7 @@ A "plug-and-play" observability SDK for Go services using the Gin framework, pre
 ## Installation
 
 ```bash
-go get github.com/alanfranciscos/lgtm-observability-sdk-go
+go get github.com/alanfranciscos/otel-lgtm-sdk-go
 ```
 
 ## Quick Start
@@ -25,8 +25,8 @@ package main
 
 import (
     "context"
-    "github.com/alanfranciscos/lgtm-observability-sdk-go/pkg/telemetry"
-    "github.com/alanfranciscos/lgtm-observability-sdk-go/pkg/telemetry/middleware"
+    "github.com/alanfranciscos/otel-lgtm-sdk-go/pkg/telemetry"
+    "github.com/alanfranciscos/otel-lgtm-sdk-go/pkg/telemetry/middleware"
     "github.com/gin-gonic/gin"
 )
 

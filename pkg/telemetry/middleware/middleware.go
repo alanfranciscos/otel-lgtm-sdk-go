@@ -3,8 +3,8 @@ package middleware
 import (
 	"time"
 
-	"github.com/alanfranciscos/lgtm-observability-sdk-go/internal/core"
-	"github.com/alanfranciscos/lgtm-observability-sdk-go/pkg/telemetry"
+	"github.com/alanfranciscos/otel-lgtm-sdk-go/internal/core"
+	"github.com/alanfranciscos/otel-lgtm-sdk-go/pkg/telemetry"
 	"github.com/gin-gonic/gin"
 	"go.opentelemetry.io/otel"
 	"go.opentelemetry.io/otel/attribute"
